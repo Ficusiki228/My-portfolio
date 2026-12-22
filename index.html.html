@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Reggae+One&family=Revalia&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Revalia&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <title>ИПД-САЙТ</title>
+        <script src="jquery-3.5.1.min.js"></script>
+        <link rel="stylesheet" href="lightzoom/style.css">
+        <script src="myscript.js"></script>
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    </head>
+
+    <body>
+        <header>
+            <div class="wrapper">
+                <div class="header_wrapper">
+                    <div class="header_logo">
+                    <h1 id="headerLogo">&#9876</h1>
+                    </div>
+
+                    <div class="menu_image" id="menuTrigger">
+                        <img src="menu-icon.png" alt="menu_img">
+                    </div>
+
+                    <div class="header_menu" id="headerMenu">
+                        <a href="#intro" class="menu_item">ГЛАВНАЯ</a> 
+                        <a href="#aboutt" class="menu_item">ОБ АВТОРЕ</a> 
+                        <a href="#projectss" class="menu_item">РАБОТЫ</a> 
+                        <a href="#processs" class="menu_item">ПРОЦЕССЫ</a> 
+                        <a href="#sendd" class="menu_item">КОНТАКТЫ</a>
+                    </div> 
+                </div>
+            </div>
+            
+        </header>
+
+        <main>
+            <section class="intro" id="intro">
+                <div class="intro_left">
+                    <img class="intro_img" src="intro_logo.svg" alt="INTRO">
+                </div>
+
+                <div class="intro_right">
+                    <h1 id="myTitle" class="intro_tittle">
+                        Дизайн и вёрстка
+                    </h1>
+                    <p class="intro_text">
+                        loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба
+                    </p>
+                    <button id="myButton" class="intro_button">Написать мне</button>
+                    <div id="myModal" class="modal">
+                        <div id="myContent" class="modal_content">
+                            <div class="close" id="myClose">&times;</div>
+                            <div class="send_wrapper">
+                        <h1 class="modal_title">
+                            Хотите веб-сайт?
+                        </h1>
+                        
+                        <form action="send_mail.php" method="post">
+                            <div class="send_form">
+                                <div>
+                                    <input name="form1" type="text" class="form1 formstyle" placeholder="Ваше имя">
+                                    <input name="form2" type="email" class="form2 formstyle" placeholder="Ваш email">
+                                </div>
+                                    <textarea name="form3" cols="45" rows="10" class="form3 formstyle" placeholder="Сообщение"></textarea>
+                                    <button id="myModalButton" class="modal_button">ОТПРАВИТЬ</button>
+                            </div>
+                            
+                        </form>
+                   </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            
+
+            <section class="about" id="aboutt">
+                <div class="wrapper">
+                    <div class="about_wrapper">
+                        <div class="about_block">
+                    <h2 class="about_title">
+                        Обо мне
+                    </h2>
+                    <p class="about_text">
+                        loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба
+                    </p>
+                        </div>
+                    </div>
+                </div>
+                
+            </section>
+
+            <section class="projects" id="projectss">
+                <div class="wrapper">
+                    <div class="projects_wrapper">
+                        <div class="projects_block">
+                            <img src="projects.svg" alt="Проэкты">
+                            <img src="projects.svg" alt="Проэкты">
+                            <img src="projects.svg" alt="Проэкты">
+                            <img src="projects.svg" alt="Проэкты">
+                            <img src="projects.svg" alt="Проэкты">
+                            <img src="projects.svg" alt="Проэкты">
+                        </div>
+                    </div>
+                </div>
+                
+            </section>
+
+            <section class="skills" id="skillss">
+                <div class="wrapper">
+                    <div class="skills_wrapper">
+                        <div class="skills_left">
+                            <h3 class="skills_title">Мои навыки</h3>
+                            <h4 class="skill skill_1">Scratch</h4>
+                            <h4 class="skill skill_2">Unity</h4>
+                            <h4 class="skill skill_3">Unreal Engine</h4>
+                        </div>
+                        <div class="skills_right">
+                            <img src="imogg.webp" alt="my_photo" class="skills_img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="process" id="processs">
+                <div class="wrapper">
+                    <div class="process_wrapper">
+                        <div class="process_block">
+                            <h1 class="process_title">Как я работаю</h1>
+                            <p class="process_text">loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба</p>
+                        </div>
+                        <video src="verstka.mp4" class="process_video" controls="controls"></video>
+                        <video src="verstka_sz.mp4" class="process_video" controls="controls"></video>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="gallery">
+                    <div class="gallery_str">
+                        <a href="gallery1.png" class="lightzoom"><img src="gallery1.png" alt="gallery1" class="gallery_img"></a>
+                        <a href="gallery2.png" class="lightzoom"><img src="gallery2.png" alt="gallery2" class="gallery_img"></a>
+                        <a href="gallery1.png" class="lightzoom"><img src="gallery1.png" alt="gallery1" class="gallery_img"></a>
+                        <a href="gallery2.png" class="lightzoom"><img src="gallery2.png" alt="gallery2" class="gallery_img"></a>  
+                    </div>
+                    <div class="gallery_str">
+                        <a href="gallery2.png" class="lightzoom"><img src="gallery2.png" alt="gallery2" class="gallery_img"></a>
+                        <a href="gallery1.png" class="lightzoom"><img src="gallery1.png" alt="gallery1" class="gallery_img"></a>
+                        <a href="gallery2.png" class="lightzoom"><img src="gallery2.png" alt="gallery2" class="gallery_img"></a>
+                        <a href="gallery1.png" class="lightzoom"><img src="gallery1.png" alt="gallery1" class="gallery_img"></a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="send" id="sendd">
+                <div class="wrapper">
+                   <div class="send_wrapper">
+                        <h1 class="send_title">
+                            Хотите веб-сайт?
+                        </h1>
+                        <p class="send_text">loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба loren ipsum - это текст рыба</p>
+                        <form  action="send_mail.php" method="post">
+                            <div class="send_form">
+                                <div>
+                                    <input name="form1" type="text" class="form1 formstyle" placeholder="Ваше имя">
+                                    <input name="form2" type="email" class="form2 formstyle" placeholder="Ваш email">
+                                </div>
+                                    <textarea name="form3" cols="45" rows="10" class="form3 formstyle" placeholder="Сообщение"></textarea>
+                                    <button class="send_button" id="sendBut" type="button">ОТПРАВИТЬ</button>
+                            </div>
+                            
+                        </form>
+                   </div> 
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrapper">
+                <div class="footer_wrapper">
+                    <div class="left_footer">
+                        <h3 class="footer_title">Владимир Трамп</h3>
+                        <p class="footer_text">&copy 2033. Все права защищены.</p>
+                    </div>
+
+                    <div class="right_footer">
+                        <img src="vk-logo.png" alt="VK" class="footer_img">
+                        <img src="vk-logo.png" alt="VK" class="footer_img">
+                        <img src="vk-logo.png" alt="VK" class="footer_img">
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+        <link rel="stylesheet" href="lightzoom/style.css">
+        <script src="lightzoom/lightzoom.js"></script>
+
+        <script>jQuery('.lightzoom').lightzoom({speed: 400, viewTitle: true, IsOverlayClickClosing: true, isEscClosing: true, overlapOpacity: 0.9, isWindowClickClosing:  true});</script>
+        <script src="myscript.js"></script>
+    </body>
+</html>
